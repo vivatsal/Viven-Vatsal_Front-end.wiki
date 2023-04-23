@@ -102,7 +102,7 @@ List.propTypes = {
 };
 
 List.defaultProps = {
-  items: [{ text: "Hello" }, { text: "Hi" }, { text: "World" }],
+  items: null,
 };
 
 export default List;`

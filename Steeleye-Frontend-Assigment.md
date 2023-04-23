@@ -2,7 +2,7 @@
 
 > List component is a component which leverages the concept of memoization, which is primarily used for increasing rendering speed while decreasing rendering operations by caching a component’s render() result upon an initial render cycle, and re-using it given the same inputs (props, state, class properties, function variables).
 
-> List Component is a component which consists of several SingleListItem components, which is also based on the concept of memoisation.
+> List Component is a component which consists of several SingleListItem components, which is also based on the concept of memoization.
 
 > SingleListItem component takes in index, isSelected, onClickHandler and text as props and it displays the text on the screen. As soon as we click on a SingleListItem component, the onClickHandler function stores the value of the index associated with that component in the selectedIndex usestate. Hence, at the time of rendering the List Component, we match the index of every SingleListItem component with value stored in the selectedIndex usestate, and as soon as they match, it trigers the isSelected parameter associated with that particular SingleListItem component to true and therefore, changes the background color of that particular SingleListItem component from red to green.
 

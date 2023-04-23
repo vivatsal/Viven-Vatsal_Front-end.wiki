@@ -43,7 +43,8 @@ to the SingleListItem component.
 
 # Code
 
-```import React, { useState, useEffect, memo } from "react";
+```
+import React, { useState, useEffect, memo } from "react";
 import PropTypes from "prop-types";
 
 // Single List Item
@@ -105,7 +106,8 @@ List.defaultProps = {
   items: [{ text: "Hello" }, { text: "Hi" }, { text: "World" }],
 };
 
-export default List;```
+export default List;
+
 
 
 

@@ -1,4 +1,4 @@
-1. Explain what the simple List component does.
+``1. Explain what the simple List component does.
 
 > List component is a component which leverages the concept of memoization, which is primarily used for increasing rendering speed while decreasing rendering operations by caching a component’s render() result upon an initial render cycle, and re-using it given the same inputs (props, state, class properties, function variables).
 
@@ -30,20 +30,20 @@
 > In the WrappedListComponent component, we should at first verify that items array is not empty, then only we should try to try map over the individual item object stored in the 
 items array. 
 
--> Warning Solution:
+* Warning Solution:
 
 -> We have to pass key argument to every SingleListItem component, when we are trying to map through the elements of the items object.
 
--> Optimization:
+* Optimization:
 
--> In order to remove the redundancy in the code, we should directly initialize the memoized SingleListItem component instead of making an WrappedSingleListItem component and then initializing it 
+> In order to remove the redundancy in the code, we should directly initialize the memoized SingleListItem component instead of making an WrappedSingleListItem component and then initializing it 
 to the SingleListItem component.
 
--> Similarly, we should directly initialize the memoized List component instead of making an WrappedListComponent component and then initializing it to the List component.
+> Similarly, we should directly initialize the memoized List component instead of making an WrappedListComponent component and then initializing it to the List component.
 
 # Code
 
-`import React, { useState, useEffect, memo } from "react";
+```import React, { useState, useEffect, memo } from "react";
 import PropTypes from "prop-types";
 
 // Single List Item
@@ -102,10 +102,12 @@ List.propTypes = {
 };
 
 List.defaultProps = {
-  items: null,
+  items: [{ text: "Hello" }, { text: "Hi" }, { text: "World" }],
 };
 
-export default List;`
+export default List;```
+
+
 
 
 

@@ -1,4 +1,4 @@
-``1. Explain what the simple List component does.
+1. Explain what the simple List component does.
 
 > List component is a component which leverages the concept of memoization, which is primarily used for increasing rendering speed while decreasing rendering operations by caching a component’s render() result upon an initial render cycle, and re-using it given the same inputs (props, state, class properties, function variables).
 
@@ -9,12 +9,14 @@
 2. What problems / warnings are there with code?
 
 * Errors:
+
 > The initialization of selectedIndex usestate is wrong.
 > In the propTypes of the WrappedListComponent declaration, the shapeOf argument is wrong.
 > In the WrappedSingleListItem declaration, there is an error in attaching the onClickHandler to the onClick event.
 > In the WrappedListComponent component, we have tried to iterate over the items array which can be null also and hence, will result in an error.
 
 * Warnings:
+
 > We have not passed key argument to the SingleListItem component, when we are trying to map through the elements of the items object.
 
 3. Please fix, optimize, and/or modify the component as much as you think is necessary.
@@ -32,7 +34,7 @@ items array.
 
 * Warning Solution:
 
--> We have to pass key argument to every SingleListItem component, when we are trying to map through the elements of the items object.
+> We have to pass key argument to every SingleListItem component, when we are trying to map through the elements of the items object.
 
 * Optimization:
 
@@ -107,9 +109,3 @@ List.defaultProps = {
 };
 
 export default List;
-
-
-
-
-
-
